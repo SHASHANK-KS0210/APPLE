@@ -1,4 +1,4 @@
-name: Java DevSecOps CI Pipeline
+name: Java DevSecOps CI Pipeline 2
 
 on:
   push:
